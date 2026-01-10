@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
+import logo from "@/assets/logo.jpg";
 
 const navLinks = [
   { href: "#accueil", label: "Accueil" },
@@ -36,7 +37,12 @@ const Navigation = () => {
     >
       <nav className="container mx-auto px-6 py-4 flex items-center justify-between">
         {/* Logo */}
-        <a href="#accueil" className="flex items-center gap-2">
+        <a href="#accueil" className="flex items-center gap-3">
+          <img 
+            src={logo} 
+            alt="Le Rooftop" 
+            className="h-10 w-10 md:h-12 md:w-12 rounded-full object-cover"
+          />
           <span className="text-2xl md:text-3xl font-serif font-semibold tracking-wide">
             <span className="text-primary">Le</span>{" "}
             <span className="text-foreground">Rooftop</span>
