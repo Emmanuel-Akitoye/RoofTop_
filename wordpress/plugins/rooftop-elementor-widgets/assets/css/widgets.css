@@ -1,0 +1,24 @@
+.rt-section{padding:96px 0;background:#0b101a;color:#f5efe3}
+.rt-section--alt{background:#111826}
+.rt-container{width:min(1200px,92vw);margin:0 auto}
+.rt-nav{position:sticky;top:0;z-index:50;background:rgba(11,16,26,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+.rt-nav__inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.rt-menu{display:flex;gap:16px;flex-wrap:wrap}
+.rt-menu a,.rt-brand{color:#f5efe3;text-decoration:none}
+.rt-btn{display:inline-block;padding:12px 20px;border-radius:999px;background:#e1a836;color:#0b101a;text-decoration:none;font-weight:700;border:1px solid transparent}
+.rt-btn--ghost{background:transparent;border-color:rgba(255,255,255,.25);color:#f5efe3}
+.rt-mobile-toggle{display:none}
+.rt-hero{position:relative;min-height:88vh;background-size:cover;background-position:center;display:grid;align-items:center}
+.rt-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,16,26,.4),rgba(11,16,26,.95))}
+.rt-hero__content{position:relative;z-index:1;text-align:center}
+.rt-kicker{display:inline-block;border:1px solid rgba(225,168,54,.5);padding:8px 14px;border-radius:999px;color:#e1a836}
+.rt-hero h1{font-size:clamp(2.4rem,8vw,5.6rem);margin:20px 0}
+.rt-hero__actions{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.rt-grid{display:grid;gap:24px}.rt-grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}.rt-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rt-card{padding:24px;border-radius:16px}
+.rt-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.rt-gallery img{width:100%;height:220px;object-fit:cover;border-radius:12px}
+.rt-form{padding:30px;border-radius:16px;display:grid;gap:14px}
+.rt-form input,.rt-form textarea{width:100%;padding:12px;border-radius:10px;background:#1b2432;border:1px solid #2f3746;color:#f5efe3}
+.rt-note{opacity:.8;font-size:.9rem}.rt-map{width:100%;min-height:360px;border:1px solid #2f3746;border-radius:14px}
+@media (max-width:900px){.rt-grid-2,.rt-grid-3,.rt-gallery{grid-template-columns:1fr 1fr}.rt-menu{display:none}.rt-mobile-toggle{display:inline-block}}
+@media (max-width:640px){.rt-grid-2,.rt-grid-3,.rt-gallery{grid-template-columns:1fr}}
