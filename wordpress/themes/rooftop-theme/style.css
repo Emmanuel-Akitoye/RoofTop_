@@ -1,0 +1,60 @@
+/*
+Theme Name: Rooftop Abidjan Theme
+Theme URI: https://github.com/Emmanuel-Akitoye/RoofTop_
+Author: Emmanuel Akitoye
+Description: Thème WordPress de base pour reconstruire le site Le Rooftop Abidjan avec Elementor.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.6
+Requires PHP: 8.0
+Text Domain: rooftop-theme
+*/
+
+:root {
+  --rt-background: #0b101a;
+  --rt-foreground: #f5efe3;
+  --rt-card: #151b27;
+  --rt-muted: #293243;
+  --rt-muted-foreground: #8f98a8;
+  --rt-primary: #e1a836;
+  --rt-primary-dark: #c88621;
+  --rt-accent: #d8653b;
+  --rt-border: #2f3746;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "DM Sans", system-ui, sans-serif;
+  background: var(--rt-background);
+  color: var(--rt-foreground);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.rt-site-main { min-height: 100vh; }
+.rt-container {
+  width: min(1200px, 92vw);
+  margin-inline: auto;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #e1a836 0%, #c88621 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass-card {
+  border: 1px solid rgba(255,255,255,.08);
+  background: rgba(21, 27, 39, .8);
+  backdrop-filter: blur(8px);
+}
+
+.rt-footer {
+  border-top: 1px solid var(--rt-border);
+  padding: 2rem 0;
+  background: var(--rt-card);
+}
